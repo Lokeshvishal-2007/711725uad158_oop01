@@ -78,24 +78,24 @@
     {
       "id": "polymorphism",
       "title": "I can write one piece of code that works with many kinds of object",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m4-polymorphism-abstraction",
           "title": "Polymorphism, abstraction and composition",
-          "done": false
+          "done": true
         }
       ]
     },
     {
       "id": "abstraction-composition",
       "title": "I can use abstract classes and build objects from other objects",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m4-polymorphism-abstraction",
           "title": "Polymorphism, abstraction and composition",
-          "done": false
+          "done": true
         }
       ]
     },
@@ -148,7 +148,7 @@
       ]
     }
   ],
-  "skills_can_do": 6,
+  "skills_can_do": 8,
   "checkpoints": [
     {
       "module_id": "m1-classes-objects",
@@ -174,9 +174,9 @@
     {
       "module_id": "m4-polymorphism-abstraction",
       "title": "Polymorphism, abstraction and composition",
-      "best_percent": null,
+      "best_percent": 100,
       "needed_percent": 60,
-      "passed": false
+      "passed": true
     },
     {
       "module_id": "m5-dunder-methods",
@@ -193,7 +193,7 @@
       "passed": false
     }
   ],
-  "modules_complete": 3,
+  "modules_complete": 4,
   "modules_total": 6,
   "project": {
     "id": "campus-library",
