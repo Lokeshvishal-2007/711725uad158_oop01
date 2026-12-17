@@ -102,24 +102,24 @@
     {
       "id": "dunder-methods",
       "title": "I can make my objects print, compare and add like built-in ones",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m5-dunder-methods",
           "title": "Special methods: making objects feel built-in",
-          "done": false
+          "done": true
         }
       ]
     },
     {
       "id": "protocols",
       "title": "I can make my objects work with len, in, for and with",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m5-dunder-methods",
           "title": "Special methods: making objects feel built-in",
-          "done": false
+          "done": true
         }
       ]
     },
@@ -148,7 +148,7 @@
       ]
     }
   ],
-  "skills_can_do": 8,
+  "skills_can_do": 10,
   "checkpoints": [
     {
       "module_id": "m1-classes-objects",
@@ -181,9 +181,9 @@
     {
       "module_id": "m5-dunder-methods",
       "title": "Special methods: making objects feel built-in",
-      "best_percent": null,
+      "best_percent": 100,
       "needed_percent": 60,
-      "passed": false
+      "passed": true
     },
     {
       "module_id": "m6-advanced",
@@ -193,7 +193,7 @@
       "passed": false
     }
   ],
-  "modules_complete": 4,
+  "modules_complete": 5,
   "modules_total": 6,
   "project": {
     "id": "campus-library",
