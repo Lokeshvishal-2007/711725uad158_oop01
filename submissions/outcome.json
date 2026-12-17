@@ -126,7 +126,7 @@
     {
       "id": "modern-tools",
       "title": "I can use dataclasses, enums and my own exception classes",
-      "state": "not_started",
+      "state": "practising",
       "modules": [
         {
           "module_id": "m6-advanced",
@@ -138,7 +138,7 @@
     {
       "id": "design",
       "title": "I can apply the Strategy pattern and basic design principles",
-      "state": "not_started",
+      "state": "practising",
       "modules": [
         {
           "module_id": "m6-advanced",
