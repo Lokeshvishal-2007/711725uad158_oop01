@@ -78,7 +78,7 @@
     {
       "id": "polymorphism",
       "title": "I can write one piece of code that works with many kinds of object",
-      "state": "not_started",
+      "state": "practising",
       "modules": [
         {
           "module_id": "m4-polymorphism-abstraction",
@@ -90,7 +90,7 @@
     {
       "id": "abstraction-composition",
       "title": "I can use abstract classes and build objects from other objects",
-      "state": "not_started",
+      "state": "practising",
       "modules": [
         {
           "module_id": "m4-polymorphism-abstraction",
