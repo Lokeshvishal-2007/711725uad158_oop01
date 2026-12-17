@@ -30,7 +30,7 @@
     {
       "id": "encapsulation",
       "title": "I can protect an object's data with underscores and properties",
-      "state": "not_started",
+      "state": "practising",
       "modules": [
         {
           "module_id": "m2-encapsulation",
@@ -42,7 +42,7 @@
     {
       "id": "class-static-methods",
       "title": "I can choose between instance, class and static methods",
-      "state": "not_started",
+      "state": "practising",
       "modules": [
         {
           "module_id": "m2-encapsulation",
