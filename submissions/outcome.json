@@ -54,24 +54,24 @@
     {
       "id": "inheritance",
       "title": "I can write a child class that overrides and extends its parent with super()",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m3-inheritance",
           "title": "Inheritance",
-          "done": false
+          "done": true
         }
       ]
     },
     {
       "id": "mro-mixins",
       "title": "I can follow the MRO and use a mixin",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m3-inheritance",
           "title": "Inheritance",
-          "done": false
+          "done": true
         }
       ]
     },
@@ -148,7 +148,7 @@
       ]
     }
   ],
-  "skills_can_do": 4,
+  "skills_can_do": 6,
   "checkpoints": [
     {
       "module_id": "m1-classes-objects",
@@ -167,9 +167,9 @@
     {
       "module_id": "m3-inheritance",
       "title": "Inheritance",
-      "best_percent": null,
+      "best_percent": 100,
       "needed_percent": 60,
-      "passed": false
+      "passed": true
     },
     {
       "module_id": "m4-polymorphism-abstraction",
@@ -193,7 +193,7 @@
       "passed": false
     }
   ],
-  "modules_complete": 2,
+  "modules_complete": 3,
   "modules_total": 6,
   "project": {
     "id": "campus-library",
