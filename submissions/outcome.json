@@ -54,7 +54,7 @@
     {
       "id": "inheritance",
       "title": "I can write a child class that overrides and extends its parent with super()",
-      "state": "not_started",
+      "state": "practising",
       "modules": [
         {
           "module_id": "m3-inheritance",
@@ -66,7 +66,7 @@
     {
       "id": "mro-mixins",
       "title": "I can follow the MRO and use a mixin",
-      "state": "not_started",
+      "state": "practising",
       "modules": [
         {
           "module_id": "m3-inheritance",
