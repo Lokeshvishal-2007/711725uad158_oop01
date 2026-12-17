@@ -6,24 +6,24 @@
     {
       "id": "classes-objects",
       "title": "I can write a class and create objects from it",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m1-classes-objects",
           "title": "Classes and objects",
-          "done": false
+          "done": true
         }
       ]
     },
     {
       "id": "methods-self",
       "title": "I can write __init__ and methods that use self",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m1-classes-objects",
           "title": "Classes and objects",
-          "done": false
+          "done": true
         }
       ]
     },
@@ -148,14 +148,14 @@
       ]
     }
   ],
-  "skills_can_do": 0,
+  "skills_can_do": 2,
   "checkpoints": [
     {
       "module_id": "m1-classes-objects",
       "title": "Classes and objects",
-      "best_percent": null,
+      "best_percent": 100,
       "needed_percent": 60,
-      "passed": false
+      "passed": true
     },
     {
       "module_id": "m2-encapsulation",
@@ -193,7 +193,7 @@
       "passed": false
     }
   ],
-  "modules_complete": 0,
+  "modules_complete": 1,
   "modules_total": 6,
   "project": {
     "id": "campus-library",
