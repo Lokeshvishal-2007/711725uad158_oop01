@@ -30,24 +30,24 @@
     {
       "id": "encapsulation",
       "title": "I can protect an object's data with underscores and properties",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m2-encapsulation",
           "title": "Attributes, encapsulation and properties",
-          "done": false
+          "done": true
         }
       ]
     },
     {
       "id": "class-static-methods",
       "title": "I can choose between instance, class and static methods",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m2-encapsulation",
           "title": "Attributes, encapsulation and properties",
-          "done": false
+          "done": true
         }
       ]
     },
@@ -148,7 +148,7 @@
       ]
     }
   ],
-  "skills_can_do": 2,
+  "skills_can_do": 4,
   "checkpoints": [
     {
       "module_id": "m1-classes-objects",
@@ -160,9 +160,9 @@
     {
       "module_id": "m2-encapsulation",
       "title": "Attributes, encapsulation and properties",
-      "best_percent": null,
+      "best_percent": 100,
       "needed_percent": 60,
-      "passed": false
+      "passed": true
     },
     {
       "module_id": "m3-inheritance",
@@ -193,7 +193,7 @@
       "passed": false
     }
   ],
-  "modules_complete": 1,
+  "modules_complete": 2,
   "modules_total": 6,
   "project": {
     "id": "campus-library",
