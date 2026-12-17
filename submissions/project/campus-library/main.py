@@ -1,21 +1,19 @@
 from book import Book
 from ebook import EBook
-from member import Member
+from library import Library
 
-fluent = Book("Fluent Python", "Luciano Ramalho", 2)
-print(fluent.describe())
-fluent.borrow()
-print(fluent.describe())
+library = Library("Campus Library")
 
-asha = Member("Asha", 2)
-print(asha.name, "can borrow", asha.max_books, "books")
+library.add(Book("Fluent Python", "Luciano Ramalho", 2))
 
-boring = Book.from_line("Automate the Boring Stuff;Al Sweigart;1")
-print(boring.describe())
+library.add(
+    Book.from_line("Automate the Boring Stuff;Al Sweigart;1")
+)
 
-tricks = EBook("Python Tricks", "Dan Bader", 5)
-tricks.borrow()
-tricks.borrow()
+library.add(EBook("Python Tricks", "Dan Bader", 5))
 
-print(tricks.describe())
-print(isinstance(tricks, Book))
+print(library.report())
+
+print(library.find("Python Tricks").loan_days())
+
+print(library.find("Dune"))

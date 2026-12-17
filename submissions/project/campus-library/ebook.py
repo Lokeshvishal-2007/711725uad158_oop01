@@ -14,3 +14,6 @@ class EBook(Book):
 
     def describe(self):
         return f"{self.title} by {self.author} (e-book, {self.size_mb} MB)"
+
+    def loan_days(self):
+        return 7

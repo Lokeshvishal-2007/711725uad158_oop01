@@ -2,7 +2,7 @@
 
 A lending system for a college library, built one module at a time: books and e-books, members with borrowing limits, one shelf for every kind of item, readable printing, and clear errors when a loan is refused. It ends as eight Python files of cooperating classes.
 
-The file `main.py` is the one that runs. Steps done: 3 of 6.
+The file `main.py` is the one that runs. Steps done: 4 of 6.
 
 ## What it does when it's finished
 
