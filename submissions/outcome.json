@@ -1,0 +1,206 @@
+{
+  "content_id": "oop-python",
+  "title": "Object-Oriented Programming in Python",
+  "outcome": "Design and write a small multi-file Python program as a set of cooperating classes, choosing well between inheritance and composition, and using properties, abstract classes, special methods, dataclasses and custom exceptions where they fit.",
+  "skills": [
+    {
+      "id": "classes-objects",
+      "title": "I can write a class and create objects from it",
+      "state": "practising",
+      "modules": [
+        {
+          "module_id": "m1-classes-objects",
+          "title": "Classes and objects",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "methods-self",
+      "title": "I can write __init__ and methods that use self",
+      "state": "practising",
+      "modules": [
+        {
+          "module_id": "m1-classes-objects",
+          "title": "Classes and objects",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "encapsulation",
+      "title": "I can protect an object's data with underscores and properties",
+      "state": "not_started",
+      "modules": [
+        {
+          "module_id": "m2-encapsulation",
+          "title": "Attributes, encapsulation and properties",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "class-static-methods",
+      "title": "I can choose between instance, class and static methods",
+      "state": "not_started",
+      "modules": [
+        {
+          "module_id": "m2-encapsulation",
+          "title": "Attributes, encapsulation and properties",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "inheritance",
+      "title": "I can write a child class that overrides and extends its parent with super()",
+      "state": "not_started",
+      "modules": [
+        {
+          "module_id": "m3-inheritance",
+          "title": "Inheritance",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "mro-mixins",
+      "title": "I can follow the MRO and use a mixin",
+      "state": "not_started",
+      "modules": [
+        {
+          "module_id": "m3-inheritance",
+          "title": "Inheritance",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "polymorphism",
+      "title": "I can write one piece of code that works with many kinds of object",
+      "state": "not_started",
+      "modules": [
+        {
+          "module_id": "m4-polymorphism-abstraction",
+          "title": "Polymorphism, abstraction and composition",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "abstraction-composition",
+      "title": "I can use abstract classes and build objects from other objects",
+      "state": "not_started",
+      "modules": [
+        {
+          "module_id": "m4-polymorphism-abstraction",
+          "title": "Polymorphism, abstraction and composition",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "dunder-methods",
+      "title": "I can make my objects print, compare and add like built-in ones",
+      "state": "not_started",
+      "modules": [
+        {
+          "module_id": "m5-dunder-methods",
+          "title": "Special methods: making objects feel built-in",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "protocols",
+      "title": "I can make my objects work with len, in, for and with",
+      "state": "not_started",
+      "modules": [
+        {
+          "module_id": "m5-dunder-methods",
+          "title": "Special methods: making objects feel built-in",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "modern-tools",
+      "title": "I can use dataclasses, enums and my own exception classes",
+      "state": "not_started",
+      "modules": [
+        {
+          "module_id": "m6-advanced",
+          "title": "Advanced OOP: dataclasses, enums, exceptions and design",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "I can apply the Strategy pattern and basic design principles",
+      "state": "not_started",
+      "modules": [
+        {
+          "module_id": "m6-advanced",
+          "title": "Advanced OOP: dataclasses, enums, exceptions and design",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "skills_can_do": 0,
+  "checkpoints": [
+    {
+      "module_id": "m1-classes-objects",
+      "title": "Classes and objects",
+      "best_percent": null,
+      "needed_percent": 60,
+      "passed": false
+    },
+    {
+      "module_id": "m2-encapsulation",
+      "title": "Attributes, encapsulation and properties",
+      "best_percent": null,
+      "needed_percent": 60,
+      "passed": false
+    },
+    {
+      "module_id": "m3-inheritance",
+      "title": "Inheritance",
+      "best_percent": null,
+      "needed_percent": 60,
+      "passed": false
+    },
+    {
+      "module_id": "m4-polymorphism-abstraction",
+      "title": "Polymorphism, abstraction and composition",
+      "best_percent": null,
+      "needed_percent": 60,
+      "passed": false
+    },
+    {
+      "module_id": "m5-dunder-methods",
+      "title": "Special methods: making objects feel built-in",
+      "best_percent": null,
+      "needed_percent": 60,
+      "passed": false
+    },
+    {
+      "module_id": "m6-advanced",
+      "title": "Advanced OOP: dataclasses, enums, exceptions and design",
+      "best_percent": null,
+      "needed_percent": 60,
+      "passed": false
+    }
+  ],
+  "modules_complete": 0,
+  "modules_total": 6,
+  "project": {
+    "id": "campus-library",
+    "title": "Campus Library",
+    "steps_passed": 0,
+    "steps_total": 6,
+    "finished": false
+  },
+  "course_complete": false
+}

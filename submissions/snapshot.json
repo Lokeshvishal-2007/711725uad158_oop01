@@ -1,0 +1,626 @@
+{
+  "app_version": "0.3.1",
+  "content_id": "oop-python",
+  "content_version": "1.0.0",
+  "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
+  "generated_at": "2026-12-17T07:53:28Z",
+  "installation_id": "2237afd7-c0fa-44ca-95a7-8c0b2f1acfef",
+  "integrity_flags": [],
+  "log_head_hash": "1bdc15dba2f66dc442d92d626645ade6392f72a32e926417a69bbc2ee80c6c62",
+  "log_head_seq": 1,
+  "previous_commit": null,
+  "previous_snapshot_hash": null,
+  "sealed_count": 0,
+  "sealed_head_sha256": null,
+  "snapshot_id": "a45090fb-d24b-42d2-a2f9-910d3a83fbce",
+  "snapshot_schema_version": "1.0",
+  "summary": {
+    "achievements": [
+      {
+        "earned_at": "2026-12-17T07:53:26Z",
+        "id": "first_steps"
+      }
+    ],
+    "modules": [
+      {
+        "activities": [
+          {
+            "activity_id": "m1-bank-account",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-check-call",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-check-objects",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-check-self",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-fill-init",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-fix-self",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-is-vs-eq",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-library-step1",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-match-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-order-class",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-predict-alias",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-predict-dict",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-predict-init",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-rectangle",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m1-why-oop",
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
+          }
+        ],
+        "activities_passed": 1,
+        "activities_total": 15,
+        "best_assessment": null,
+        "module_id": "m1-classes-objects"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "m2-check-cls",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-check-setter",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-check-where",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-date",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-fill-property",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-fix-shared-list",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-library-step2",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-match-methods",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-predict-class-attr",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-predict-mangling",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-predict-readonly",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-safe-account",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-temperature",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m2-underscore",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 14,
+        "best_assessment": null,
+        "module_id": "m2-encapsulation"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "m3-check-lookup",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-check-override",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-check-super",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-fill-super",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-fix-super",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-is-a",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-library-step3",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-mixin",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-order-mro",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-payroll",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-predict-chain",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-predict-diamond",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-predict-isinstance",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-predict-override",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m3-unique-list",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 15,
+        "best_assessment": null,
+        "module_id": "m3-inheritance"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "m4-car",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-check-abstract",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-check-delegate",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-check-poly",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-composition-wins",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-duck",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-fill-abc",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-fix-abstract",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-library-step4",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-match-isa-hasa",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-predict-abstract",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-predict-duck",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-predict-poly",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-predict-protocol",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m4-shapes",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 15,
+        "best_assessment": null,
+        "module_id": "m4-polymorphism-abstraction"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "m5-check-money",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-check-notimpl",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-check-repr",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-countdown",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-fill-container",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-fix-hash",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-library-step5",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-linked-list",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-match-dunders",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-playlist",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-predict-call",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-predict-context",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-predict-lt",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-predict-str-repr",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m5-vector",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 15,
+        "best_assessment": null,
+        "module_id": "m5-dunder-methods"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "m6-bank-errors",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-check-dataclass",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-check-except-order",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-check-final",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-check-pillars",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-fix-default",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-library-step6",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-match-principles",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-predict-dataclass",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-predict-descriptor",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-predict-enum",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-predict-except",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-predict-slots",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-registry",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-strategy",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-traffic",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "m6-version",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "m6-advanced"
+      }
+    ],
+    "xp_total": 6
+  },
+  "work_files": []
+}
