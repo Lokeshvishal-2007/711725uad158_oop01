@@ -12,8 +12,14 @@ library.add(
 
 library.add(EBook("Python Tricks", "Dan Bader", 5))
 
-print(library.report())
+print(len(library))
 
-print(library.find("Python Tricks").loan_days())
+print("Fluent Python" in library)
+print("Dune" in library)
 
-print(library.find("Dune"))
+for item in library:
+    print(item)
+
+print(repr(library.find("Fluent Python")))
+
+print(Book("Emma", "Jane Austen") == Book("Emma", "Jane Austen", 3))

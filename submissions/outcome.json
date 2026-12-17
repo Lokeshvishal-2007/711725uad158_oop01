@@ -198,7 +198,7 @@
   "project": {
     "id": "campus-library",
     "title": "Campus Library",
-    "steps_passed": 4,
+    "steps_passed": 5,
     "steps_total": 6,
     "finished": false
   },
