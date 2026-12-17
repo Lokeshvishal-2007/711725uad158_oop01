@@ -12,6 +12,7 @@ class Member:
     def max_books(self, value):
         if not 1 <= value <= 10:
             raise ValueError("Maximum books must be between 1 and 10")
+
         self._max_books = value
 
     @property
@@ -20,3 +21,6 @@ class Member:
 
     def can_borrow(self):
         return len(self._books) < self.max_books
+
+    def record(self, item):
+        self._books.append(item)

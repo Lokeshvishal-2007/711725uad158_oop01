@@ -10,6 +10,7 @@ class Book(Item):
         if self._copies > 0:
             self._copies -= 1
             return True
+
         return False
 
     def give_back(self):
