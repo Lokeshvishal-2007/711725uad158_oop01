@@ -126,29 +126,29 @@
     {
       "id": "modern-tools",
       "title": "I can use dataclasses, enums and my own exception classes",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m6-advanced",
           "title": "Advanced OOP: dataclasses, enums, exceptions and design",
-          "done": false
+          "done": true
         }
       ]
     },
     {
       "id": "design",
       "title": "I can apply the Strategy pattern and basic design principles",
-      "state": "practising",
+      "state": "can_do",
       "modules": [
         {
           "module_id": "m6-advanced",
           "title": "Advanced OOP: dataclasses, enums, exceptions and design",
-          "done": false
+          "done": true
         }
       ]
     }
   ],
-  "skills_can_do": 10,
+  "skills_can_do": 12,
   "checkpoints": [
     {
       "module_id": "m1-classes-objects",
@@ -188,12 +188,12 @@
     {
       "module_id": "m6-advanced",
       "title": "Advanced OOP: dataclasses, enums, exceptions and design",
-      "best_percent": null,
+      "best_percent": 100,
       "needed_percent": 60,
-      "passed": false
+      "passed": true
     }
   ],
-  "modules_complete": 5,
+  "modules_complete": 6,
   "modules_total": 6,
   "project": {
     "id": "campus-library",
@@ -202,5 +202,5 @@
     "steps_total": 6,
     "finished": true
   },
-  "course_complete": false
+  "course_complete": true
 }
